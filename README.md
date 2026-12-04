@@ -66,12 +66,9 @@ python tests/e2e_smoke.py http://localhost:4173/ capturas
 
 ## Despliegue
 
-### GitHub Pages (automático)
+### Netlify conectado a GitHub (configuración actual)
 
-1. Sube el proyecto a un repositorio de GitHub.
-2. En **Settings → Pages → Build and deployment**, elige **GitHub Actions**.
-3. Cada `push` a `main` ejecuta `.github/workflows/deploy.yml`, que prueba, compila y publica.
-4. La URL quedará como `https://<usuario>.github.io/<repositorio>/`.
+El sitio está en Netlify y enlazado al repositorio: **cada cambio en la rama `main` se publica solo** en unos 2 minutos, en la misma dirección (los QR no cambian). La configuración de compilación está en `netlify.toml` (`npm run build` → `dist`).
 
 ### Cualquier hosting estático
 
