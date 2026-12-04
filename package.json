@@ -1,0 +1,39 @@
+{
+  "name": "la-ruta-de-belen",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host",
+    "test": "vitest run",
+    "lint": "oxlint",
+    "qr": "node scripts/generate-qr.mjs",
+    "guiones": "node scripts/export-guiones.mjs",
+    "voces": "node scripts/generate-voices.mjs"
+  },
+  "dependencies": {
+    "framer-motion": "^14.14.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^26.6.6",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "jsdom": "^31.0.1",
+    "oxlint": "^1.94.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  },
+  "description": "La Ruta de Bel\u00e9n: Navidad en producci\u00f3n \u2014 Los ArquiBots de Bel\u00e9n",
+  "engines": {
+    "node": ">=22.18"
+  }
+}

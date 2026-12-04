@@ -1,0 +1,56 @@
+{
+  "_instrucciones": "En 'voz' escribe el NOMBRE o el ID de una voz de tu cuenta de ElevenLabs (pestaña My Voices). Para agregar voces: Voice Library → busca con el texto de 'buscar' → Add to my voices. Ejecuta 'npm run voces -- --listar' para ver las voces disponibles y sus IDs. Si cambias la voz de un personaje, 'npm run voces' regenera solo las líneas de ese personaje.",
+  "modelo": "eleven_v3",
+  "estaciones": {
+    "01": {
+      "voz": "",
+      "buscar": "Spanish Mexican female young expressive sarcastic",
+      "personaje": "La Estrella de Belén"
+    },
+    "02": {
+      "voz": "",
+      "buscar": "Spanish Latin male theatrical dramatic narrator",
+      "personaje": "El Ángel Gabriel"
+    },
+    "03": {
+      "voz": "",
+      "buscar": "Spanish Latin female calm warm confident",
+      "personaje": "María"
+    },
+    "04": {
+      "voz": "",
+      "buscar": "Spanish Latin male deep tired middle-aged",
+      "personaje": "José"
+    },
+    "05": {
+      "voz": "",
+      "buscar": "Spanish Latin male young energetic excited",
+      "personaje": "Los Pastores"
+    },
+    "06": {
+      "voz": "",
+      "buscar": "Spanish Latin male deep elegant mature",
+      "personaje": "Melchor"
+    },
+    "07": {
+      "voz": "",
+      "buscar": "Spanish Latin male nervous fast conversational",
+      "personaje": "Gaspar"
+    },
+    "08": {
+      "voz": "",
+      "buscar": "Spanish Latin male serious authoritative",
+      "personaje": "Baltasar"
+    },
+    "09": {
+      "voz": "",
+      "buscar": "Spanish young soft sweet gentle voice (child-like, natural, not squeaky)",
+      "personaje": "El Niño Jesús (usuario final)"
+    },
+    "burrito": {
+      "voz": "",
+      "buscar": "Spanish Latin male relaxed sarcastic comedic storyteller",
+      "personaje": "Personaje secreto del final"
+    }
+  }
+}
